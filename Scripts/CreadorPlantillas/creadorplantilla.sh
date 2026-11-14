@@ -2,7 +2,7 @@
 
 #Activación en la shell del mecanismo de parada inmediata ante errores
 
-set -e
+set -euo pipefail
 
 # Función para comprobar si el archivo existe y preguntar al usuario si desea sobrescribirlo
 
